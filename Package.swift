@@ -1,10 +1,10 @@
-// swift-tools-version: 5.10
+// swift-tools-version: 6.4
 
 import PackageDescription
 
 let baseURL = "https://github.com/adison-ads/cookie-oven-webtoon"
-let artifactVer = "3.8.8"
-let checksum = "515ddd57c4680063bd623e47957068d12fd1fd81b4d7f4d40992321cccd1999d"
+let artifactVer = "3.8.10"
+let checksum = "a23cb3689800a4b7e545c750f46d8c7156d78af166896d2dc1e23c23a036ea50"
 
 let package = Package(
     name: "CookieOvenWebtoon",
@@ -15,7 +15,7 @@ let package = Package(
         )
     ],
     dependencies: [
-        .package(url: "https://github.com/adison-ads/adison-offerwall-ios-sdk", exact: "4.8.5")
+        .package(url: "https://github.com/adison-ads/adison-offerwall-ios-sdk", exact: "4.8.10")
     ],
     targets: [
         .target(
