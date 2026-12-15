@@ -3,8 +3,8 @@
 import PackageDescription
 
 let baseURL = "https://github.com/adison-ads/cookie-oven-webtoon"
-let artifactVer = "3.8.10"
-let checksum = "a23cb3689800a4b7e545c750f46d8c7156d78af166896d2dc1e23c23a036ea50"
+let artifactVer = "3.8.12"
+let checksum = "6a80fd2bc2cc73297a0d8c057d5e677b57e004189511e35bf3694459cd58acef"
 
 let package = Package(
     name: "CookieOvenWebtoon",
